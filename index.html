@@ -1,246 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Service1.css">
-    <title>SERVICE 1</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Découvrez nos 12 services premium : livraison, performance, solutions digitales, gestion financière et plus encore." />
+  <meta name="theme-color" content="#0d6efd" />
+  <meta name="author" content="Service Section" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nos Services — Service Section" />
+  <meta property="og:description" content="Découvrez nos 12 services premium pensés pour accompagner votre activité." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://example.com/favicon.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Nos Services — Service Section</title>
+
+  <!-- Évite le flash de thème au chargement -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Service Section",
+    "url": "https://example.com",
+    "logo": "https://example.com/favicon.svg",
+    "description": "Entreprise proposant une gamme de 12 services premium : livraison, performance, solutions digitales et gestion."
+  }
+  </script>
 </head>
 
 <body>
-    <div id="service1">
-        <h2 id="title-services">service</h2>
-        <div id="services-box-container">
-            <!--BOX 1-->
-            <div class="services-box box1">
-                <div class="svg">
-                    <svg class="svg1" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="M560-120v-120l40-160H320q-33 0-56.5-23.5T240-480v-360h240v240h200q33 0 56.5 23.5T760-520l-80 280h58q27 0 44.5 16.5T800-180q0 27-16.5 43.5T740-120H560Zm-80-160H200q-33 0-56.5-23.5T120-360v-480h80v480h280v80Z" />
-                    </svg>
-                    <path xmlns="http://www.w3.org/2000/svg"
-                        d="M560-120v-120l40-160H320q-33 0-56.5-23.5T240-480v-360h240v240h200q33 0 56.5 23.5T760-520l-80 280h58q27 0 44.5 16.5T800-180q0 27-16.5 43.5T740-120H560Zm-80-160H200q-33 0-56.5-23.5T120-360v-480h80v480h280v80Z" />
-                </div>
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 2-->
-            <div class="services-box box2">
-                <div class="svg">
-                    <svg class="svg2" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
-                    </svg>
-                </div>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
 
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 3-->
-            <div class="services-box box3">
-                <div class="svg">
-                    <svg class="svg3" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="m422-232 207-248H469l29-227-185 267h139l-30 208ZM320-80l40-280H160l360-520h80l-40 320h240L400-80h-80Zm151-390Z" />
-                    </svg>
-                </div>
-
-                <div class="text">
-
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 4-->
-            <div class="services-box box4">
-                <div class="svg">
-                    <svg class="svg4" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="M280-240q-100 0-170-70T40-480q0-100 70-170t170-70h400q100 0 170 70t70 170q0 100-70 170t-170 70H280Zm0-80h400q66 0 113-47t47-113q0-66-47-113t-113-47H280q-66 0-113 47t-47 113q0 66 47 113t113 47Zm0-40q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm200-120Z" />
-                    </svg>
-                </div>
-
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-
-
-
-
-
-            <!--BOX 5-->
-            <div class="services-box box1">
-                <div class="svg">
-                    <svg class="svg5" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="M280-400q-33 0-56.5-23.5T200-480q0-33 23.5-56.5T280-560q33 0 56.5 23.5T360-480q0 33-23.5 56.5T280-400Zm0 160q-100 0-170-70T40-480q0-100 70-170t170-70q67 0 121.5 33t86.5 87h352l120 120-180 180-80-60-80 60-85-60h-47q-32 54-86.5 87T280-240Zm0-80q56 0 98.5-34t56.5-86h125l58 41 82-61 71 55 75-75-40-40H435q-14-52-56.5-86T280-640q-66 0-113 47t-47 113q0 66 47 113t113 47Z" />
-                    </svg>
-                </div>
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 6-->
-            <div class="services-box box2">
-                <div class="svg">
-                    <svg class="svg6" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
-                    </svg>
-                </div>
-
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 7-->
-            <div class="services-box box3">
-                <div class="svg">
-                    <svg class="svg7" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="M240-160q-33 0-56.5-23.5T160-240q0-33 23.5-56.5T240-320q33 0 56.5 23.5T320-240q0 33-23.5 56.5T240-160Zm240 0q-33 0-56.5-23.5T400-240q0-33 23.5-56.5T480-320q33 0 56.5 23.5T560-240q0 33-23.5 56.5T480-160Zm240 0q-33 0-56.5-23.5T640-240q0-33 23.5-56.5T720-320q33 0 56.5 23.5T800-240q0 33-23.5 56.5T720-160ZM240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400ZM240-640q-33 0-56.5-23.5T160-720q0-33 23.5-56.5T240-800q33 0 56.5 23.5T320-720q0 33-23.5 56.5T240-640Zm240 0q-33 0-56.5-23.5T400-720q0-33 23.5-56.5T480-800q33 0 56.5 23.5T560-720q0 33-23.5 56.5T480-640Zm240 0q-33 0-56.5-23.5T640-720q0-33 23.5-56.5T720-800q33 0 56.5 23.5T800-720q0 33-23.5 56.5T720-640Z" />
-                    </svg>
-                </div>
-
-                <div class="text">
-
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 8-->
-            <div class="services-box box4">
-                <div class="svg">
-                    <svg class="svg8" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960"
-                        width="80px" fill="#e3e3e3">
-                        <path
-                            d="m606-286-33-144 111-96-146-13-58-136v312l126 77ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" />
-                    </svg>
-                </div>
-
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-
-
-
-
-
-
-            <!--BOX 9-->
-            <div class="services-box box1">
-                <div class="svg">
-                <svg class="svg9" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="#e3e3e3"><path d="m606-286-33-144 111-96-146-13-58-136v312l126 77ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>    
-                </div>
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-
-
-            <!--BOX 10-->
-            <div class="services-box box2">
-                <div class="svg">
-                <svg class="svg10" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="#e3e3e3"><path d="M420-360q-17 0-28.5-11.5T380-400v-40h60v20h80v-40H420q-17 0-28.5-11.5T380-500v-60q0-17 11.5-28.5T420-600h120q17 0 28.5 11.5T580-560v40h-60v-20h-80v40h100q17 0 28.5 11.5T580-460v60q0 17-11.5 28.5T540-360H420Zm260 0q-17 0-28.5-11.5T640-400v-40h60v20h80v-40H680q-17 0-28.5-11.5T640-500v-60q0-17 11.5-28.5T680-600h120q17 0 28.5 11.5T840-560v40h-60v-20h-80v40h100q17 0 28.5 11.5T840-460v60q0 17-11.5 28.5T800-360H680Zm-520 0q-17 0-28.5-11.5T120-400v-160q0-17 11.5-28.5T160-600h120q17 0 28.5 11.5T320-560v40h-60v-20h-80v120h80v-20h60v40q0 17-11.5 28.5T280-360H160Z"/></svg>    
-                </div>
-
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 11-->
-            <div class="services-box box3">
-                <div class="svg">
-                <svg class="svg11" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="#e3e3e3"><path d="M260-120q-58 0-99-41t-41-99q0-58 41-99t99-41h60v-160h-60q-58 0-99-41t-41-99q0-58 41-99t99-41q58 0 99 41t41 99v60h160v-60q0-58 41-99t99-41q58 0 99 41t41 99q0 58-41 99t-99 41h-60v160h60q58 0 99 41t41 99q0 58-41 99t-99 41q-58 0-99-41t-41-99v-60H400v60q0 58-41 99t-99 41Zm0-80q25 0 42.5-17.5T320-260v-60h-60q-25 0-42.5 17.5T200-260q0 25 17.5 42.5T260-200Zm440 0q25 0 42.5-17.5T760-260q0-25-17.5-42.5T700-320h-60v60q0 25 17.5 42.5T700-200ZM400-400h160v-160H400v160ZM260-640h60v-60q0-25-17.5-42.5T260-760q-25 0-42.5 17.5T200-700q0 25 17.5 42.5T260-640Zm380 0h60q25 0 42.5-17.5T760-700q0-25-17.5-42.5T700-760q-25 0-42.5 17.5T640-700v60Z"/></svg>    
-                </div>
-
-                <div class="text">
-
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-            <!--BOX 12-->
-            <div class="services-box box4">
-                <div class="svg">
-                <svg class="svg12" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="#e3e3e3"><path d="M280-280h80v-400h-80v400Zm320-80h80v-320h-80v320ZM440-480h80v-200h-80v200ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></svg>    
-                </div>
-
-                <div class="text">
-                    <h3>bloo</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vero accusantium veniam saepe
-                        accusamus debitis ea! Itaque ut consequuntur porro sed rerum, quas repellendus? Quisquam animi
-                        aspernatur sint expedita quod.
-                    </p>
-                </div>
-            </div>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Retour à l'accueil">Service<span>Section</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Basculer le thème clair/sombre">
+              <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                   fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="5" />
+                <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+              </svg>
+              <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                   fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
     </div>
-</body>
+  </header>
 
+  <main id="main">
+    <!-- SERVICES -->
+    <section id="services" class="services-section" aria-labelledby="title-services">
+      <div class="container">
+        <h1 id="title-services">Nos Services</h1>
+
+        <div id="services-box-container" class="services-grid">
+          <!-- Carte 1 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-1" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M560-120v-120l40-160H320q-33 0-56.5-23.5T240-480v-360h240v240h200q33 0 56.5 23.5T760-520l-80 280h58q27 0 44.5 16.5T800-180q0 27-16.5 43.5T740-120H560Zm-80-160H200q-33 0-56.5-23.5T120-360v-480h80v480h280v80Z"/></svg>
+            </div>
+            <h3>Livraison Express</h3>
+            <p>Transport rapide et fiable de vos colis partout en France, avec suivi en temps réel.</p>
+          </article>
+
+          <!-- Carte 2 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-2" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Z"/></svg>
+            </div>
+            <h3>Satisfaction Client</h3>
+            <p>Un accompagnement personnalisé pour une expérience irréprochable du début à la fin.</p>
+          </article>
+
+          <!-- Carte 3 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-3" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m422-232 207-248H469l29-227-185 267h139l-30 208ZM320-80l40-280H160l360-520h80l-40 320h240L400-80h-80Z"/></svg>
+            </div>
+            <h3>Performance &amp; Rapidité</h3>
+            <p>Des solutions optimisées pour des résultats instantanés, sans compromis sur la qualité.</p>
+          </article>
+
+          <!-- Carte 4 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-4" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M280-240q-100 0-170-70T40-480q0-100 70-170t170-70h400q100 0 170 70t70 170q0 100-70 170t-170 70H280Zm0-80h400q66 0 113-47t47-113q0-66-47-113t-113-47H280q-66 0-113 47t-47 113q0 66 47 113t113 47Zm0-40q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Z"/></svg>
+            </div>
+            <h3>Solutions Digitales</h3>
+            <p>Des appareils et logiciels adaptés à vos besoins, pour une transition numérique réussie.</p>
+          </article>
+
+          <!-- Carte 5 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-5" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M280-400q-33 0-56.5-23.5T200-480q0-33 23.5-56.5T280-560q33 0 56.5 23.5T360-480q0 33-23.5 56.5T280-400Zm0 160q-100 0-170-70T40-480q0-100 70-170t170-70q67 0 121.5 33t86.5 87h352l120 120-180 180-80-60-80 60-85-60h-47q-32 54-86.5 87T280-240Zm0-80q56 0 98.5-34t56.5-86h125l58 41 82-61 71 55 75-75-40-40H435q-14-52-56.5-86T280-640q-66 0-113 47t-47 113q0 66 47 113t113 47Z"/></svg>
+            </div>
+            <h3>Mobilité &amp; Transport</h3>
+            <p>Des services de déplacement flexibles et sécurisés, pour vous et vos équipes.</p>
+          </article>
+
+          <!-- Carte 6 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg>
+            </div>
+            <h3>Téléchargements</h3>
+            <p>Récupérez vos fichiers rapidement et en toute sécurité depuis notre plateforme.</p>
+          </article>
+
+          <!-- Carte 7 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-7" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M240-160q-33 0-56.5-23.5T160-240q0-33 23.5-56.5T240-320q33 0 56.5 23.5T320-240q0 33-23.5 56.5T240-160Zm240 0q-33 0-56.5-23.5T400-240q0-33 23.5-56.5T480-320q33 0 56.5 23.5T560-240q0 33-23.5 56.5T480-160Zm240 0q-33 0-56.5-23.5T640-240q0-33 23.5-56.5T720-320q33 0 56.5 23.5T800-240q0 33-23.5 56.5T720-160ZM240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400ZM240-640q-33 0-56.5-23.5T160-720q0-33 23.5-56.5T240-800q33 0 56.5 23.5T320-720q0 33-23.5 56.5T240-640Zm240 0q-33 0-56.5-23.5T400-720q0-33 23.5-56.5T480-800q33 0 56.5 23.5T560-720q0 33-23.5 56.5T480-640Zm240 0q-33 0-56.5-23.5T640-720q0-33 23.5-56.5T720-800q33 0 56.5 23.5T800-720q0 33-23.5 56.5T720-640Z"/></svg>
+            </div>
+            <h3>Applications Multi-plateformes</h3>
+            <p>Une suite d'outils disponibles sur tous vos appareils, synchronisés en continu.</p>
+          </article>
+
+          <!-- Carte 8 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-8" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m606-286-33-144 111-96-146-13-58-136v312l126 77ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+            </div>
+            <h3>Excellence Reconnue</h3>
+            <p>Une qualité de service plébiscitée par nos clients et récompensée par nos pairs.</p>
+          </article>
+
+          <!-- Carte 9 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-9" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m606-286-33-144 111-96-146-13-58-136v312l126 77ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+            </div>
+            <h3>Qualité Premium</h3>
+            <p>Un haut niveau d'exigence à chaque étape de votre projet, pour un résultat durable.</p>
+          </article>
+
+          <!-- Carte 10 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-10" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M420-360q-17 0-28.5-11.5T380-400v-40h60v20h80v-40H420q-17 0-28.5-11.5T380-500v-60q0-17 11.5-28.5T420-600h120q17 0 28.5 11.5T580-560v40h-60v-20h-80v40h100q17 0 28.5 11.5T580-460v60q0 17-11.5 28.5T540-360H420Zm260 0q-17 0-28.5-11.5T640-400v-40h60v20h80v-40H680q-17 0-28.5-11.5T640-500v-60q0-17 11.5-28.5T680-600h120q17 0 28.5 11.5T840-560v40h-60v-20h-80v40h100q17 0 28.5 11.5T840-460v60q0 17-11.5 28.5T800-360H680Zm-520 0q-17 0-28.5-11.5T120-400v-160q0-17 11.5-28.5T160-600h120q17 0 28.5 11.5T320-560v40h-60v-20h-80v120h80v-20h60v40q0 17-11.5 28.5T280-360H160Z"/></svg>
+            </div>
+            <h3>Gestion Financière</h3>
+            <p>Un suivi clair et rigoureux de vos opérations, pour piloter sereinement votre activité.</p>
+          </article>
+
+          <!-- Carte 11 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-11" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M260-120q-58 0-99-41t-41-99q0-58 41-99t99-41h60v-160h-60q-58 0-99-41t-41-99q0-58 41-99t99-41q58 0 99 41t41 99v60h160v-60q0-58 41-99t99-41q58 0 99 41t41 99q0 58-41 99t-99 41h-60v160h60q58 0 99 41t41 99q0 58-41 99t-99 41q-58 0-99-41t-41-99v-60H400v60q0 58-41 99t-99 41Zm0-80q25 0 42.5-17.5T320-260v-60h-60q-25 0-42.5 17.5T200-260q0 25 17.5 42.5T260-200Zm440 0q25 0 42.5-17.5T760-260q0-25-17.5-42.5T700-320h-60v60q0 25 17.5 42.5T700-200ZM400-400h160v-160H400v160ZM260-640h60v-60q0-25-17.5-42.5T260-760q-25 0-42.5 17.5T200-700q0 25 17.5 42.5T260-640Zm380 0h60q25 0 42.5-17.5T760-700q0-25-17.5-42.5T700-760q-25 0-42.5 17.5T640-700v60Z"/></svg>
+            </div>
+            <h3>Extensions &amp; Intégrations</h3>
+            <p>Connectez vos outils existants et étendez vos possibilités sans friction technique.</p>
+          </article>
+
+          <!-- Carte 12 -->
+          <article class="service-card" data-reveal>
+            <div class="service-icon icon-12" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M280-280h80v-400h-80v400Zm320-80h80v-320h-80v320ZM440-480h80v-200h-80v200ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Z"/></svg>
+            </div>
+            <h3>Analyse &amp; Reporting</h3>
+            <p>Visualisez vos données et prenez de meilleures décisions grâce à des rapports clairs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section" aria-labelledby="title-contact">
+      <div class="container container-narrow">
+        <h2 id="title-contact">Contactez-nous</h2>
+        <p class="section-intro">Une question ? Un projet ? Écrivez-nous, nous revenons vers vous sous 24h.</p>
+
+        <form class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="2" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+          </div>
+          <button type="submit">Envoyer le message</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Service Section. Tous droits réservés.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MJoel-Neel" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
 </html>
